@@ -1,0 +1,47 @@
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 400px;
+  margin: 32px auto 0;
+  text-align: left;
+}
+
+.feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  padding: 10px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  font: inherit;
+  resize: vertical;
+}
+
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+  outline: 2px solid #747bff;
+  outline-offset: 2px;
+}
+
+.feedback-form button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #242424;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 200ms ease-in;
+  transition-property: background-color;
+}
+
+.feedback-form button:hover,
+.feedback-form button:focus {
+  background-color: #747bff;
+}
